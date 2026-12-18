@@ -1,0 +1,116 @@
+<!doctype html><html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f3ea"><meta name="description" content="Estime la croissance de ton épargne et la durée de tes retraits avec tes propres hypothèses."><title>Faire durer · Calculateur d’épargne</title><style>:root{--bg:#f7f3ea;--ink:#29362d;--sage:#e4ecde;--line:#cbd2c3;--forest:#284e36;--clay:#864631;--mute:#4c5c50;--serif:Georgia,serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:1rem/1.5 system-ui,sans-serif}.shell{width:min(1040px,calc(100% - 3rem));margin:auto}a,button{color:var(--forest);text-underline-offset:.25em}button{border:0;background:transparent;padding:.55rem 0;cursor:pointer;text-decoration:underline;font:inherit;font-size:.95rem}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--clay);outline-offset:3px}header{border-bottom:1px solid var(--line)}.top{min-height:65px;display:flex;justify-content:space-between;align-items:center}.top strong{font:700 1.3rem var(--serif)}.top a{font-size:.93rem}.hero{padding:clamp(2rem,5vw,4rem) 0 1.75rem}.tag{margin:0 0 .55rem;color:var(--clay);font-size:.86rem;letter-spacing:.13em;text-transform:uppercase;font-weight:730}h1,h2,legend{font-family:var(--serif);line-height:1.02;font-weight:normal;margin:0;letter-spacing:-.035em}h1{font-size:clamp(3.45rem,9vw,7rem)}h2{font-size:clamp(2rem,4.2vw,3.35rem)}.lede{max-width:44ch;font-size:1.12rem;color:var(--mute);margin:1rem 0 0}.formtop{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;padding:.55rem 0}.formtop p{font-size:.91rem;color:var(--mute);margin:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}fieldset{min-width:0;margin:0;padding:.7rem 1.25rem 1.2rem;border-radius:16px;border:1px solid var(--line);background:#fffdf7}legend{padding:0 .4rem;font-size:2rem}fieldset p{color:var(--mute);margin:0 0 .85rem}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.inputs label{font-size:.93rem;font-weight:620;display:grid;align-content:end;line-height:1.3}.inputs input{display:block;width:100%;background:#fffdf8;font:inherit;font-size:1rem;color:var(--ink);border:1px solid #a0ad9e;border-radius:8px;margin-top:.35rem;min-height:44px;padding:.5rem .65rem}.inputs input[aria-invalid=true]{border:2px solid var(--clay);background:#fff2eb}.check{display:flex;align-items:center;gap:.55rem;margin-top:.8rem;font-size:.9rem}.check input{width:1.1rem;height:1.1rem;accent-color:var(--forest);flex:none}#message{margin:0;color:var(--clay)}#message:not(:empty){padding:.6rem 0}#results{scroll-margin-top:1rem;margin-top:1.4rem}.chartbox{background:var(--sage);border:1px solid #bccbb9;border-radius:19px;padding:clamp(1rem,3vw,1.8rem)}.chartbox svg{width:100%;display:block;margin-top:-.2rem}.chartlabel{margin-top:1rem;font-size:.88rem;color:var(--mute)}.axis,.key{display:flex;justify-content:space-between;font-size:.88rem;color:var(--mute)}.key{justify-content:center;gap:1.1rem;flex-wrap:wrap;margin-top:.6rem}.key span::before{content:"";display:inline-block;width:15px;height:3px;background:var(--forest);vertical-align:middle;margin-right:7px}.key span+span::before{background:var(--clay)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1rem 0}.stats div{border:1px solid var(--line);padding:1rem;border-radius:13px;background:#fffdf7}.stats dt{color:var(--mute);font-size:.91rem}.stats dd{margin:.3rem 0 0;font:normal clamp(1.35rem,3vw,2.1rem) var(--serif);overflow-wrap:anywhere}.fine{font-size:.92rem;color:var(--mute);border-top:1px solid var(--line);padding:0 0 1rem}footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:1rem 0;border-top:1px solid var(--line);font-size:.88rem;color:var(--mute)}@media(max-width:700px){.shell{width:calc(100% - 2rem)}.formgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.formtop{margin-bottom:.6rem}.hero{padding-bottom:1.35rem}.chartbox svg{min-height:130px}}
+[hidden]{display:none!important}.compare-controls{margin-top:1rem;border:1px solid var(--line);border-radius:14px;background:#f1f2e8;padding:.7rem 1rem}.compare-controls .check{margin:0;min-height:38px;font-weight:680}.compare-controls #shiftSettings{padding:.3rem .1rem .25rem}.compare-controls #shiftSettings label{display:block;font-size:.93rem}.compare-controls output{font-weight:740;color:var(--forest);margin-left:.25rem}.compare-controls input[type=range]{display:block;margin:.42rem 0 .28rem;width:min(22rem,100%);min-height:25px;accent-color:var(--forest)}.compare-controls p{margin:.2rem 0 0;font-size:.9rem;color:var(--mute)}.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}.compare-card{padding:clamp(.65rem,2vw,1.2rem);background:#fffdf7;border:1px solid var(--line);border-radius:13px;min-width:0}.compare-card h3{font:normal clamp(1.5rem,4vw,2.2rem)/1 var(--serif);margin:0}.compare-card .timing{font-size:.89rem;color:var(--mute);margin:.45rem 0}.compare-card dl{margin:.72rem 0}.compare-card dl div{border-top:1px solid var(--line);padding:.36rem 0;display:grid;grid-template-columns:1fr auto;gap:.45rem}.compare-card dt,.compare-card .case-status{font-size:.88rem}.compare-card dd{margin:0;font-size:.94rem;font-weight:710}.compare-card.case-b{border-top:3px dashed #80553e}.compare-card .case-status{margin:.6rem 0 0;font-weight:650;color:var(--forest)}.key #compareKey::before{height:0;border-top:2px dashed #80553e;background:transparent}@media(max-width:670px){.compare-card dl div{grid-template-columns:1fr;gap:0}.compare-card dt{min-height:2.65em}.compare-card .timing{min-height:2.75em}}
+</style></head>
+<body><header><div class="shell top"><strong>Faire durer</strong><a href="#results">Voir la projection</a></div></header>
+<main class="shell">
+<section class="hero"><p class="tag">Calculateur d’épargne</p><h1>Faire grandir.<br>Faire durer.</h1><p class="lede">Vois combien tu pourrais accumuler, puis combien de temps ton épargne pourrait couvrir tes retraits.</p></section>
+<form id="fields" novalidate><div class="formtop"><p>Exemple fictif modifiable · dollars canadiens</p><button type="button" id="exampleReset">Recharger l’exemple</button></div>
+<div class="formgrid">
+<fieldset><legend>Accumulation</legend><p>Du premier dépôt au début des retraits.</p><div class="inputs"><label for="initial">Capital de départ ($)<input id="initial" value="40000" type="text" inputmode="decimal" maxlength="12" autocomplete="off"></label><label for="deposit">Cotisation mensuelle ($)<input id="deposit" value="300" type="text" inputmode="decimal" maxlength="12" autocomplete="off"></label><label for="y1">Années d’épargne<input id="y1" value="15" type="text" inputmode="numeric" maxlength="12" autocomplete="off"></label><label for="grow">Rendement annuel (%)<input id="grow" value="5" type="text" inputmode="decimal" maxlength="12" autocomplete="off"></label></div></fieldset>
+<fieldset><legend>Décaissement</legend><p>Quand tu commences à vivre sur ton épargne.</p><div class="inputs"><label for="withdrawal">Retrait mensuel au départ ($)<input id="withdrawal" value="600" type="text" inputmode="decimal" maxlength="12" autocomplete="off"></label><label for="y2">Années de retraits<input id="y2" value="25" type="text" inputmode="numeric" maxlength="12" autocomplete="off"></label><label for="dec">Rendement annuel (%)<input id="dec" value="4" type="text" inputmode="decimal" maxlength="12" autocomplete="off"></label><label for="inflation">Inflation annuelle (%)<input id="inflation" value="2" type="text" inputmode="decimal" maxlength="12" autocomplete="off"></label></div><label class="check"><input type="checkbox" id="index" checked>Augmenter les retraits chaque année selon l’inflation</label></fieldset>
+</div><div class="compare-controls">
+<label class="check"><input type="checkbox" id="compareOn" checked>Comparer avec un début de retraits plus tôt</label>
+<div id="shiftSettings"><label for="shift">Combien d’années plus tôt? <output id="shiftValue" for="shift">5 ans</output></label><input id="shift" type="range" min="0" max="15" value="5" step="1" aria-describedby="compareHelp"><p id="compareHelp">Même date de fin, mêmes montants mensuels et mêmes taux. Seule la date de début des retraits change.</p></div>
+</div><p id="message" role="status"></p></form>
+<section id="results" aria-labelledby="verdict">
+<div class="chartbox"><p class="tag">Projection</p><h2 id="verdict" aria-live="polite"></h2><div class="chartlabel"><span id="high"></span></div>
+<svg viewBox="0 0 700 185" role="img" aria-labelledby="chartTitle" aria-describedby="chartDesc"><title id="chartTitle">Évolution du solde</title><desc id="chartDesc"></desc><path d="M18 22H682 M18 72H682 M18 122H682 M18 172H682" stroke="#adbba8" stroke-width="1" fill="none"/><path id="fillPath" fill="#dce8d8"/><line id="phase" y1="19" y2="172" stroke="#5c705d" stroke-dasharray="4 4"/><path id="accPath" fill="none" stroke="#30583d" stroke-width="3" vector-effect="non-scaling-stroke"/><path id="comparePath" fill="none" stroke="#80553e" stroke-width="2.5" stroke-dasharray="6 5" vector-effect="non-scaling-stroke"/><circle id="comparePoint" r="4" fill="#f7f3ea" stroke="#80553e" stroke-width="2"/><path id="decPath" fill="none" stroke="#944e37" stroke-width="3" vector-effect="non-scaling-stroke"/><circle id="point" r="4.5" fill="#30583d"/></svg>
+<div class="axis"><span>Départ</span><span id="endYear"></span></div><div class="key"><span>Scénario A · Accumulation</span><span>Scénario A · Retraits</span><span id="compareKey">Scénario B · Retraits plus tôt</span></div>
+</div>
+<div id="comparison" class="compare-grid" aria-label="Comparaison des deux scénarios">
+<section class="compare-card" aria-labelledby="caseATitle"><p class="tag">Scénario A</p><h3 id="caseATitle">Départ prévu</h3><p class="timing" id="caseATime"></p><dl>
+<div><dt>Capital au premier retrait</dt><dd id="aAt"></dd></div>
+<div><dt>Solde à la fin</dt><dd id="aEnd"></dd></div>
+<div><dt>Total retiré</dt><dd id="aPaid"></dd></div>
+<div><dt>Retrait mensuel de départ jusqu’à épuisement à la fin*</dt><dd id="aLimit"></dd></div>
+</dl><p class="case-status" id="aStatus"></p></section>
+<section class="compare-card case-b" aria-labelledby="caseBTitle"><p class="tag">Scénario B</p><h3 id="caseBTitle">Départ plus tôt</h3><p class="timing" id="caseBTime"></p><dl>
+<div><dt>Capital au premier retrait</dt><dd id="bAt"></dd></div>
+<div><dt>Solde à la fin</dt><dd id="bEnd"></dd></div>
+<div><dt>Total retiré</dt><dd id="bPaid"></dd></div>
+<div><dt>Retrait mensuel de départ jusqu’à épuisement à la fin*</dt><dd id="bLimit"></dd></div>
+</dl><p class="case-status" id="bStatus"></p></section>
+</div>
+<dl class="stats" id="singleStats"><div><dt>Capital au début des retraits</dt><dd id="capital"></dd></div><div><dt>Solde en fin de période</dt><dd id="final"></dd></div><div><dt>Total des retraits effectués</dt><dd id="paid"></dd></div><div><dt>Retrait mensuel de départ qui épuise le solde sur la durée choisie*</dt><dd id="limit"></dd></div></dl>
+</section>
+<aside class="fine"><p>*Montant théorique selon tes hypothèses, pas un retrait recommandé. La projection suppose des rendements constants, des mouvements en fin de mois et des montants en dollars futurs. Elle n’inclut pas les impôts. Entre un rendement net de frais si tu veux en tenir compte. Les rendements réels varient et peuvent être négatifs.</p><a href="https://www.getsmarteraboutmoney.ca/learning-path/understanding-risk/inflation-your-investments/">Comprendre l’effet de l’inflation</a></aside>
+</main><footer class="shell">Faire durer <span>Simulation seulement · Aucun chiffre envoyé</span></footer><script>function simulate({initial, deposit, grow, y1, withdrawal, dec, y2, inflation, index}){
+ const n1=y1*12,n2=y2*12,g=Math.pow(1+grow/100,1/12),d=Math.pow(1+dec/100,1/12);
+ let v=initial,p=[v],paid=0,short=null,maxInitial=0,discount=1;
+ for(let m=1;m<=n1;m++){v=v*g+deposit;p.push(v);}
+ const at=v;
+ for(let m=1;m<=n2;m++){
+  const mul=index?Math.pow(1+inflation/100,Math.floor((m-1)/12)):1;
+  discount*=d;maxInitial+=mul/discount;
+  const want=withdrawal*mul;v*=d;
+  if(short===null&&v+0.00001<want)short=m;
+  const take=Math.min(v,want);paid+=take;v=Math.max(0,v-take);p.push(v);
+ }
+ return {at,end:v,paid,short,p,limit:maxInitial?at/maxInitial:0};
+}
+function earlierScenario(input,yearsEarlier){
+ const offset=Math.max(0,Math.min(input.y1,Math.floor(yearsEarlier)));
+ const inputs={...input,y1:input.y1-offset,y2:input.y2+offset};
+ return {offset,inputs,result:simulate(inputs)};
+}
+if(typeof module!=='undefined') module.exports={simulate,earlierScenario};
+if(typeof document!=='undefined'){
+const $=s=>document.getElementById(s), F=$('fields');
+const nf=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'CAD',maximumFractionDigits:0});
+const mf=new Intl.NumberFormat('fr-CA',{style:'currency',currency:'CAD', minimumFractionDigits:2});
+const set=(id,t)=>$(id).textContent=t;
+const specs={initial:[0,1e8],deposit:[0,1e6],grow:[-50,30],y1:[0,60,true],withdrawal:[0,1e6],dec:[-50,30],y2:[1,60,true],inflation:[0,20]};
+function read(k){const [lo,hi,integer]=specs[k], el=$(k),s=el.value.trim().replace(/[,]/g,'.'); const n=Number(s);
+ const valid=/^-?\d+(?:\.\d{1,2})?$/.test(s)&&Number.isFinite(n)&&n>=lo&&n<=hi&&(!integer||Number.isInteger(n));
+ el.setAttribute('aria-invalid',String(!valid));return valid?n:null;}
+const years=n=>n+' an'+(n===1?'':'s');
+function status(r,input){
+ if(!input.withdrawal)return 'Aucun retrait prévu.';
+ if(r.short===null)return 'Retraits couverts pendant '+years(input.y2)+'.';
+ if(r.short===1)return 'Le premier retrait n’est pas couvert au complet.';
+ const yr=Math.floor((r.short-1)/12),mo=(r.short-1)%12;
+ return 'Retraits complets pendant '+(yr?years(yr)+(mo?' et ':''):'')+(mo?mo+' mois':'')+'.';
+}
+function resultCard(prefix,r,input){
+ set(prefix+'At',nf.format(r.at));set(prefix+'End',nf.format(r.end));set(prefix+'Paid',nf.format(r.paid));
+ set(prefix+'Limit',mf.format(Math.floor((r.limit+1e-9)*100)/100));set(prefix+'Status',status(r,input));
+}
+function render(){
+ const input=Object.fromEntries(Object.keys(specs).map(k=>[k,read(k)]));input.index=$('index').checked;
+ if(Object.values(input).includes(null)){$('results').hidden=true;set('message','Vérifie les champs signalés avant de recalculer.');return;}
+ $('results').hidden=false;set('message','');
+ const result=simulate(input),{at,end,paid,short,p,limit}=result;
+ const comparing=$('compareOn').checked;
+ const slip=$('shift'), off=Math.min(Number(slip.value),input.y1);
+ slip.max=input.y1;slip.value=off;slip.disabled=input.y1===0;
+ set('shiftValue',years(off));
+ $('shiftSettings').hidden=!comparing;$('singleStats').hidden=comparing;$('comparison').hidden=!comparing;
+ $('compareKey').hidden=!comparing;$('comparePath').style.display=comparing?'':'none';$('comparePoint').style.display=comparing?'':'none';
+ const alt=comparing?earlierScenario(input,off):null;
+ if(alt){
+  resultCard('a',result,input);resultCard('b',alt.result,alt.inputs);
+  set('caseATime',years(input.y1)+' d’épargne · '+years(input.y2)+' de retraits');
+  set('caseBTime',years(alt.inputs.y1)+' d’épargne · '+years(alt.inputs.y2)+' de retraits');
+  set('caseBTitle',off===0?'Même date de départ':years(off)+' plus tôt');
+ }
+ set('capital',nf.format(at));set('final',nf.format(end));set('paid',nf.format(paid));set('limit',mf.format(Math.floor((limit+1e-9)*100)/100));
+ if(short!==null){const yrs=Math.floor((short-1)/12),m=(short-1)%12;set('verdict',short===1?'Le premier retrait n’est pas couvert au complet.':'Retraits complets pendant '+(yrs?yrs+' an'+(yrs>1?'s':'')+(m?' et ':''):'')+(m?m+' mois':'')+'.');}
+ else set('verdict',input.withdrawal===0?'Aucun retrait prévu.':'Les retraits sont couverts sur '+input.y2+(input.y2===1?' an.':' ans.'));
+ const max=Math.max(1,...p,...(alt?alt.result.p:[])), last=p.length-1,x=i=>18+664*i/last,y=v=>172-150*v/max;
+ const anchor=input.y1*12, px=x(anchor);
+ const path=(a,b,series=p)=>series.slice(a,b+1).map((v,i)=>(i?'L':'M')+x(i+a).toFixed(2)+' '+y(v).toFixed(2)).join(' ');
+ $('accPath').setAttribute('d',path(0,anchor));$('decPath').setAttribute('d',path(anchor,last));
+ $('fillPath').setAttribute('d',path(0,last)+' L682 172 L18 172Z');
+ $('phase').setAttribute('x1',px);$('phase').setAttribute('x2',px);$('point').setAttribute('cx',px);$('point').setAttribute('cy',y(at));
+ if(alt){
+  const j=alt.inputs.y1*12, series=alt.result.p;
+  $('comparePath').setAttribute('d',off?path(j,last,series):'');
+  $('comparePoint').setAttribute('cx',x(j));$('comparePoint').setAttribute('cy',y(series[j]));$('comparePoint').style.display=off?'':'none';
+  set('verdict','Même horizon, deux dates de départ.');
+ }
+ set('chartDesc','Capital de départ : '+nf.format(p[0])+'. Au premier retrait : '+nf.format(at)+'. Solde à la fin : '+nf.format(end)+'.');set('high',nf.format(max));set('endYear',(input.y1+input.y2)+' ans');
+}
+F.addEventListener('submit',e=>e.preventDefault());
+F.addEventListener('input',render);$('exampleReset').addEventListener('click',()=>{F.reset();$('shift').max=15;$('shift').value=5;render();});render();
+}
+</script></body></html>
